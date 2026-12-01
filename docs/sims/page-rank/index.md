@@ -1,8 +1,8 @@
 ---
 title: PageRank
 description: Interactive visualization of Google's PageRank algorithm showing iterative calculation of node importance in directed graphs
-image: /sims/page-rank/page-rank.png
-og:image: /sims/page-rank/page-rank.png
+image: sims/page-rank/page-rank.png
+og:image: sims/page-rank/page-rank.png
 quality_score: 80
 ---
 

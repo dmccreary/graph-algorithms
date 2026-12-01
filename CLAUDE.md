@@ -15,10 +15,13 @@ mkdocs build
 
 # Run local development server at http://localhost:8000
 mkdocs serve
-
-# Deploy to GitHub Pages (does not commit source code)
-mkdocs gh-deploy
 ```
+
+This site is built and deployed with Zensical (`zensical build`/`zensical
+serve`, same `mkdocs.yml`), not `mkdocs gh-deploy`. Deployment to GitHub
+Pages runs automatically via GitHub Actions (`.github/workflows/docs.yml`)
+on every push to `main`. Keep `mkdocs build --strict` passing too — it still
+catches nav/link breaks Zensical doesn't flag.
 
 ### Environment Setup
 If working with MkDocs Material social cards (requires image processing):

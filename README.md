@@ -68,10 +68,13 @@ An interactive educational course on graph algorithms featuring hands-on JavaScr
 ```bash
 # Build static site
 mkdocs build
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
 ```
+
+This site is built and deployed with [Zensical](https://zensical.org), the
+Rust-based successor to MkDocs from the Material for MkDocs team. Deployment
+to GitHub Pages happens automatically via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main` — there is no manual
+`mkdocs gh-deploy` step anymore.
 
 ## 📁 Project Structure
 

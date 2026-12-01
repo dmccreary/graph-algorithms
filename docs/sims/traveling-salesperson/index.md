@@ -1,8 +1,8 @@
 ---
 title: Traveling Salesperson Problem
 description: Interactive visualization of the Traveling Salesperson Problem (TSP) - finding the shortest route visiting all cities using vis-network
-image: /sims/traveling-salesperson/traveling-salesperson.png
-og:image: /sims/traveling-salesperson/traveling-salesperson.png
+image: sims/traveling-salesperson/traveling-salesperson.png
+og:image: sims/traveling-salesperson/traveling-salesperson.png
 quality_score: 85
 ---
 

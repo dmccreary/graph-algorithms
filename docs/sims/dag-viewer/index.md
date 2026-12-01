@@ -1,8 +1,8 @@
 ---
 title: DAG Viewer
 description: Interactive left-to-right Directed Acyclic Graph (DAG) viewer using vis-network.js for visualizing concept dependencies
-image: /sims/dag-viewer/dag-viewer.png
-og:image: /sims/dag-viewer/dag-viewer.png
+image: sims/dag-viewer/dag-viewer.png
+og:image: sims/dag-viewer/dag-viewer.png
 quality_score: 72
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: Graph Clustering
 description: Interactive tutorial on clustering nodes in graph visualizations using vis-network.js to simplify complex network diagrams
-image: /sims/clustering/cluster-a-b-c.png
-og:image: /sims/clustering/cluster-a-b-c.png
+image: sims/clustering/cluster-a-b-c.png
+og:image: sims/clustering/cluster-a-b-c.png
 quality_score: 78
 ---
 

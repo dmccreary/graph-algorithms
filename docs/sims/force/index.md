@@ -1,8 +1,8 @@
 ---
 title: Force Directed Graph Layout
 description: Interactive simulation of force-directed graph placement algorithm using p5.js with step-by-step controls
-image: /sims/force/force.png
-og:image: /sims/force/force.png
+image: sims/force/force.png
+og:image: sims/force/force.png
 quality_score: 68
 ---
 

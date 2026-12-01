@@ -1,8 +1,8 @@
 ---
 title: Weighted Graph
 description: Interactive visualization of weighted graphs showing edge distances between US metropolitan cities using p5.js
-image: /sims/weighted-graph/weighted-graph.png
-og:image: /sims/weighted-graph/weighted-graph.png
+image: sims/weighted-graph/weighted-graph.png
+og:image: sims/weighted-graph/weighted-graph.png
 quality_score: 72
 ---
 

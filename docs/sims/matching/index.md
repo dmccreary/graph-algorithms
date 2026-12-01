@@ -1,8 +1,8 @@
 ---
 title: Graph Matching
 description: Interactive demonstrations of graph matching problems including schema matching, resource matching, and entity resolution
-image: /sims/matching/student-mentor-match.png
-og:image: /sims/matching/student-mentor-match.png
+image: sims/matching/student-mentor-match.png
+og:image: sims/matching/student-mentor-match.png
 quality_score: 65
 ---
 

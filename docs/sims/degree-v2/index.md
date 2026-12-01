@@ -1,8 +1,8 @@
 ---
 title: Degree V2
 description: Interactive p5.js visualization demonstrating how graph degree changes based on the number of connections between vertices
-image: /sims/degree-v2/degree-v2.png
-og:image: /sims/degree-v2/degree-v2.png
+image: sims/degree-v2/degree-v2.png
+og:image: sims/degree-v2/degree-v2.png
 quality_score: 75
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: Learning Graph
 description: Interactive visualization of a learning graph showing concept dependencies and taxonomies using vis-network.js
-image: /sims/learning-graph/learning-graph.png
-og:image: /sims/learning-graph/learning-graph.png
+image: sims/learning-graph/learning-graph.png
+og:image: sims/learning-graph/learning-graph.png
 quality_score: 70
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: Data Element Matcher
 description: Interactive visualization for matching data elements between source and target schemas using p5.js
-image: /sims/data-element-match/data-element-match.png
-og:image: /sims/data-element-match/data-element-match.png
+image: sims/data-element-match/data-element-match.png
+og:image: sims/data-element-match/data-element-match.png
 quality_score: 65
 ---
 

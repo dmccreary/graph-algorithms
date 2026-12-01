@@ -1,8 +1,8 @@
 ---
 title: Breadth First Search
 description: Interactive visualization of the Breadth-First Search (BFS) graph traversal algorithm using p5.js
-image: /sims/bfs/bfs.png
-og:image: /sims/bfs/bfs.png
+image: sims/bfs/bfs.png
+og:image: sims/bfs/bfs.png
 quality_score: 72
 ---
 

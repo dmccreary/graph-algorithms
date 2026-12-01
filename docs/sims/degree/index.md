@@ -1,8 +1,8 @@
 ---
 title: Graph Degree
 description: Interactive visualization showing incoming, outgoing, and total degree of nodes in a directed graph using p5.js
-image: /sims/degree/degree.png
-og:image: /sims/degree/degree.png
+image: sims/degree/degree.png
+og:image: sims/degree/degree.png
 quality_score: 75
 ---
 

@@ -1,3 +1,7 @@
+---
+image: img/cover.png
+---
+
 # AI-Assisted Graph Algorithms
 
 ![](./img/cover.webp){ width="500" }
