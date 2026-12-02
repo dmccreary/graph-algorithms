@@ -53,12 +53,14 @@ An interactive educational course on graph algorithms featuring hands-on JavaScr
 
 3. **Install dependencies**
    ```bash
-   pip install mkdocs "mkdocs-material[imaging]"
+   pip install mkdocs "mkdocs-material[imaging]"   # the established builder
+   pip install zensical                            # the new one
    ```
 
 4. **Run local development server**
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
    
    Visit [http://localhost:8000](http://localhost:8000) to view the site locally.
@@ -68,6 +70,7 @@ An interactive educational course on graph algorithms featuring hands-on JavaScr
 ```bash
 # Build static site
 mkdocs build
+# or: zensical build -s
 ```
 
 This site is built and deployed with [Zensical](https://zensical.org), the
@@ -100,7 +103,7 @@ to GitHub Pages happens automatically via GitHub Actions
 
 ## 🛠️ Technologies Used
 
-- **Documentation**: MkDocs with Material theme
+- **Documentation**: MkDocs with Material theme (also builds with [Zensical](https://zensical.org))
 - **Visualization**: p5.js, vis.js, Cytoscape.js, D3.js, Sigma.js
 - **Hosting**: GitHub Pages
 - **Languages**: JavaScript, Python, Markdown
@@ -133,5 +136,6 @@ This project is licensed under the [Creative Commons Attribution-NonCommercial-S
 ## 🙏 Acknowledgments
 
 - Built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/)
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - Visualization libraries: p5.js, vis.js, Cytoscape.js, D3.js, Sigma.js
 - Educational content inspired by graph theory research and best practices
